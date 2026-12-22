@@ -24,3 +24,37 @@ Dashboard Features
 Key Learning
 
 Gained practical experience in Power BI dashboard development, data visualization, filters, and analytical reporting.
+
+
+## MediBuddy Insurance Analysis
+
+### Project Overview
+This project focuses on analyzing medical insurance data and predicting insurance charges using Machine Learning techniques. It includes data preprocessing, model training, prediction, and performance evaluation.
+
+### Tools & Technologies Used
+- Python
+- Google Colab
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+
+### Machine Learning Models
+- Linear Regression
+- Random Forest
+- Gradient Boosting
+
+### Model Evaluation
+The models were evaluated using:
+- Mean Absolute Error (MAE)
+- Root Mean Squared Error (RMSE)
+- R² Score
+
+Gradient Boosting achieved an R² Score of approximately 0.863.
+
+### Key Learnings
+- Data preprocessing and analysis
+- Machine Learning model development
+- Insurance charge prediction
+- Model comparison and evaluation
