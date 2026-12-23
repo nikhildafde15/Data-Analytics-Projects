@@ -58,3 +58,12 @@ Gradient Boosting achieved an R² Score of approximately 0.863.
 - Machine Learning model development
 - Insurance charge prediction
 - Model comparison and evaluation
+
+
+Project Demo Videos
+
+PhonePe Transaction Analytics Dashboard
+https://youtu.be/i1V_6YhSd8o
+
+MediBuddy Insurance Analysis
+https://youtu.be/rTS0aC2YDjk
