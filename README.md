@@ -1,16 +1,16 @@
-PhonePe Transaction Analytics Dashboard
+## PhonePe Transaction Analytics Dashboard
 
-Project Overview
+### Project Overview
 
 This project analyzes PhonePe digital payment transactions in India from 2018 to 2022 using Microsoft Power BI.
 
-Tools Used
+### Tools Used
 
 - Microsoft Power BI
 - Data Visualization
 - Data Analysis
 
-Dashboard Features
+### Dashboard Features
 
 - Total Transaction Amount
 - Total Transactions
@@ -21,9 +21,14 @@ Dashboard Features
 - Top 10 Districts by Transaction Amount
 - Top 10 Districts by Registered Users
 
-Key Learning
+### Key Learning
 
 Gained practical experience in Power BI dashboard development, data visualization, filters, and analytical reporting.
+
+### Project Demo Video
+
+PhonePe Transaction Analytics Dashboard
+https://youtu.be/i1V_6YhSd8o
 
 
 ## MediBuddy Insurance Analysis
@@ -60,10 +65,7 @@ Gradient Boosting achieved an R² Score of approximately 0.863.
 - Model comparison and evaluation
 
 
-Project Demo Videos
-
-PhonePe Transaction Analytics Dashboard
-https://youtu.be/i1V_6YhSd8o
+### Project Demo Video
 
 MediBuddy Insurance Analysis
 https://youtu.be/rTS0aC2YDjk
