@@ -76,7 +76,7 @@ Gradient Boosting achieved an R² score of approximately 0.8629.
 - Model comparison and evaluation
 
 ## Project Demo
-https://youtu.be/rTSoaC2YDjK
+https://youtu.be/rTS0aC2YDjk
 
 ## Author
 Nikhil Dafde
