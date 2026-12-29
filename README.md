@@ -1,17 +1,16 @@
-## PhonePe Transaction Analytics Dashboard
+# PhonePe Transaction Analytics Dashboard
 
-### Project Overview
+## Project Overview
+This project analyzes PhonePe digital payment transactions across India from 2018 to 2022 using Microsoft Power BI.
 
-This project analyzes PhonePe digital payment transactions in India from 2018 to 2022 using Microsoft Power BI.
-
-### Tools Used
-
+## Tools & Technologies
 - Microsoft Power BI
-- Data Visualization
 - Data Analysis
+- Data Visualization
+- DAX
+- Business Intelligence
 
-### Dashboard Features
-
+## Dashboard Features
 - Total Transaction Amount
 - Total Transactions
 - Year, Quarter and State Filters
@@ -21,27 +20,29 @@ This project analyzes PhonePe digital payment transactions in India from 2018 to
 - Top 10 Districts by Transaction Amount
 - Top 10 Districts by Registered Users
 
-### Key Learning
+## Key Insights
+1. Transaction activity increased significantly between 2018 and 2022.
+2. Some states contributed a larger share of total transaction value.
+3. Peer-to-peer payments represented a major component of transaction value.
 
-Gained practical experience in Power BI dashboard development, data visualization, filters, and analytical reporting.
 
-### Project Demo Video
-
-PhonePe Transaction Analytics Dashboard
+## Project Demo
 https://youtu.be/i1V_6YhSd8o
 
-### Author
+## Author
 Nikhil Dafde
 
 
 
 
-## MediBuddy Insurance Analysis
 
-### Project Overview
-This project focuses on analyzing medical insurance data and predicting insurance charges using Machine Learning techniques. It includes data preprocessing, model training, prediction, and performance evaluation.
 
-### Tools & Technologies Used
+# MediBuddy Insurance Analysis – Python & Machine Learning
+
+## Project Overview
+This project focuses on analyzing medical insurance data and predicting insurance charges using machine learning techniques.
+
+## Tools & Technologies
 - Python
 - Google Colab
 - Pandas
@@ -50,30 +51,35 @@ This project focuses on analyzing medical insurance data and predicting insuranc
 - Seaborn
 - Scikit-learn
 
-### Machine Learning Models
+## Data Analysis
+- Data Cleaning and Preprocessing
+- Exploratory Data Analysis (EDA)
+- Analysis of Age, BMI, Smoking Status and Insurance Charges
+
+## Machine Learning Models
 - Linear Regression
 - Random Forest
 - Gradient Boosting
 
-### Model Evaluation
-The models were evaluated using:
+## Model Evaluation
+Models were evaluated using:
 - Mean Absolute Error (MAE)
 - Root Mean Squared Error (RMSE)
 - R² Score
 
-Gradient Boosting achieved an R² Score of approximately 0.863.
+Gradient Boosting achieved an R² score of approximately 0.8629.
 
-### Key Learnings
+## Key Learnings
 - Data preprocessing and analysis
-- Machine Learning model development
+- Machine learning model development
 - Insurance charge prediction
 - Model comparison and evaluation
 
+## Project Demo
+https://youtu.be/rTSoaC2YDjK
 
-### Project Demo Video
-
-MediBuddy Insurance Analysis
-https://youtu.be/rTS0aC2YDjk
+## Author
+Nikhil Dafde
 
 ### Author
 Nikhil Dafde
